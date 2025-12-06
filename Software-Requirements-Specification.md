@@ -1,6 +1,6 @@
 # Software Requirements Specification (SRS)
 
-### **Null Society Expense Tracker - Microservices-Based Web Application**
+### **Bombastic Devs Expense Tracker - Microservices-Based Web Application**
 
 **Version:** 1.0
 
