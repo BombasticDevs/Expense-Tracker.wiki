@@ -165,7 +165,7 @@ The Expense Tracker is a standalone, cloud-based system built using a microservi
 
 A microservices architecture is adopted for scalability and maintainability. Services communicate via REST and RabbitMQ events.
 
-![diagram-export-11-7-2025-12_59_22-AM.png](diagram-export-11-7-2025-12_59_22-AM.png)
+<img width="1332" height="596" alt="image" src="https://github.com/user-attachments/assets/7074b36a-1e28-4258-b33f-c4d0793ba597" />
 
 **Main Services:**
 
