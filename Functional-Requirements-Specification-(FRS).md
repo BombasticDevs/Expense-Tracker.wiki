@@ -1,5 +1,6 @@
-# **Functional Requirements Specification (FRS) — Version 0.1**
+# **Functional Requirements Specification (FRS)**
 
+**Version 1.0**
 **Project:** Bombastic Devs Expense Tracker — Release 1.0
 **WBS Reference:** 2.1.1
 **Document Status:** For Stakeholder Review
