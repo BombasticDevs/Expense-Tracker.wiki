@@ -23,7 +23,7 @@
 | **Approved By**       | (Pending)                                                                       |
 | **Source References** | SRS.md v1.0 (06 Nov 2025), WBS.md v1.0 (09 Nov 2025), FRS.md v1.0 (09 Nov 2025) |
 | **Scope**             | Web-based Bombastic Devs Expense Tracker – Release 1.0                          |
-| **Confidentiality**   | Internal Use Only – Premium Account Software Division                           |
+| **Confidentiality**   | Internal Use Only                                                               |
 
 ---
 
